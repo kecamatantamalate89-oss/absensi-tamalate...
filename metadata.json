@@ -1,0 +1,5 @@
+{
+  "name": "Siaga Absen Tamalate",
+  "description": "Aplikasi Absensi Pemerintah Kota Makassar Kecamatan Tamalate",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
